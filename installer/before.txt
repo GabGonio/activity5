@@ -1,1 +1,11 @@
-Update this before file with details user should know before installing.
+Before You Install Sports Application
+
+Please review the following before continuing:
+- Close other applications to avoid interruptions during installation.
+- Ensure you have permission to install software on this computer.
+- The installer will place application files and create a desktop shortcut.
+
+Before-install information files are important because they prepare users,
+reduce setup errors, and clearly communicate what installation will do.
+
+Gab Gonio

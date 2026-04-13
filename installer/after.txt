@@ -1,1 +1,13 @@
-Update this after file with details user should know after installing.
+Installation Complete
+
+Sports Application has been installed successfully.
+
+After installation:
+- Launch the app from the desktop shortcut or Start menu.
+- If prompted by Windows, allow the app to run.
+- Verify the player table loads and the message button works.
+
+After-install information files are important because they confirm success,
+provide next steps, and help users validate expected functionality.
+
+Gab Gonio

@@ -1,1 +1,14 @@
-Update this license file with licensing details.
+Sports Application License Agreement
+
+Copyright (c) 2026 RRC Polytech
+
+Permission is granted to use this software for educational and evaluation purposes.
+You may install and run this software on your device for coursework related to COMP-2327.
+
+You may not redistribute, sell, or modify this software for commercial use.
+This software is provided "as is", without warranty of any kind, express or implied.
+
+License files are important because they define how software can be used, shared,
+and protected for both developers and end users.
+
+Gab Gonio
