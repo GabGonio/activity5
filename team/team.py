@@ -67,8 +67,7 @@ class Team:
             player (Player): The player to be added to the team.
 
         Raises:
-            TypeError: Raised when the player is not an instance of
-                Player.
+            TypeError: Raised when the player is not an instance of Player.
         """
 
         if not isinstance(player, Player):
