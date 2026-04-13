@@ -6,6 +6,7 @@ Desktop.ini
 *.pyc
 *.pyo
 __pycache__/
+.venv
 
 # Visual Studio Code
 .vscode/
